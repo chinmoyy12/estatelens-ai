@@ -1,0 +1,17 @@
+{
+  "name": "EstateLens AI",
+  "short_name": "EstateLens",
+  "description": "Understand Property Value. Predict Smarter. Invest Better.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#102A43",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

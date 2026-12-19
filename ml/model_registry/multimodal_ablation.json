@@ -1,0 +1,53 @@
+{
+  "dataset_records": 23189,
+  "train_size": 19779,
+  "test_size": 3410,
+  "experiments": [
+    {
+      "modality_set": "A. Tabular-Only",
+      "feature_count": 21,
+      "training_seconds": 0.404,
+      "mae_usd": 245215.87,
+      "rmse_usd": 970338.25,
+      "r2": 0.5243,
+      "median_ae_usd": 77599.53,
+      "mape_pct": 41.89,
+      "smape_pct": 29.22
+    },
+    {
+      "modality_set": "B. Tabular + Geospatial",
+      "feature_count": 32,
+      "training_seconds": 0.603,
+      "mae_usd": 195527.15,
+      "rmse_usd": 927408.59,
+      "r2": 0.5654,
+      "median_ae_usd": 46558.33,
+      "mape_pct": 33.39,
+      "smape_pct": 20.49
+    },
+    {
+      "modality_set": "C. Tabular + Listing Text SVD",
+      "feature_count": 37,
+      "training_seconds": 1.053,
+      "mae_usd": 197851.32,
+      "rmse_usd": 879547.7,
+      "r2": 0.6091,
+      "median_ae_usd": 53109.91,
+      "mape_pct": 35.02,
+      "smape_pct": 22.27
+    },
+    {
+      "modality_set": "D. Full Multimodal (Tabular + Geo + Text)",
+      "feature_count": 48,
+      "training_seconds": 1.38,
+      "mae_usd": 177728.72,
+      "rmse_usd": 843566.19,
+      "r2": 0.6404,
+      "median_ae_usd": 47330.17,
+      "mape_pct": 32.0,
+      "smape_pct": 20.08
+    }
+  ],
+  "finding": "Adding geospatial context dramatically reduces test error versus tabular-only; textual SVD adds complementary neighborhood granularity where structured locality priors are sparse.",
+  "photo_modality_note": "Official open transaction registries (NYC DOF, Singapore HDB, France DVF) do not include property photographs; photographs uploaded by users are analysed by the CV quality/condition pipeline as transparent visual context."
+}

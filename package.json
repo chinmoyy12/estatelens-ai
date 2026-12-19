@@ -1,0 +1,27 @@
+{
+  "name": "estate-lens-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EstateLens AI - Production-Grade AI House Price Prediction & Real Estate Intelligence Platform",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev:web": "pnpm --filter @estatelens/web dev",
+    "dev:ext": "pnpm --filter @estatelens/extension dev",
+    "build": "pnpm -r build",
+    "build:web": "pnpm --filter @estatelens/web build",
+    "build:ext:chrome": "pnpm --filter @estatelens/extension build",
+    "build:ext:firefox": "pnpm --filter @estatelens/extension build:firefox",
+    "build:ext:edge": "pnpm --filter @estatelens/extension build:edge",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.66.1"
+  }
+}

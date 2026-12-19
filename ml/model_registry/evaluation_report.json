@@ -1,0 +1,650 @@
+{
+  "active_model_name": "XGBoost Regressor",
+  "active_model_version": "v20261218_040154",
+  "dataset_version": "open_verified_23189_20261218",
+  "artifact_path": "ml\\model_registry\\active_model_bundle.joblib",
+  "artifact_checksum_sha256": "1a60e459601ddd8171b14d3256c2a2fe79079d1e64877a86256bd395cbacdf34",
+  "trained_at": "2026-12-18T04:01:57.254712+00:00",
+  "seed": 42,
+  "total_records": 23189,
+  "train_size": 16288,
+  "validation_size": 3491,
+  "test_size": 3410,
+  "target_type": "verified_transaction",
+  "conformal_alpha": 0.1,
+  "q_hat_log": 0.5011,
+  "empirical_interval_coverage": 0.8956,
+  "mean_interval_width_usd": 716050.44,
+  "subgroup_conformal_coverage": [
+    {
+      "segment_type": "city",
+      "segment_value": "New York",
+      "count": 1017,
+      "empirical_coverage": 0.8407,
+      "mean_width_usd": 1425669.12
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Singapore",
+      "count": 1014,
+      "empirical_coverage": 1.0,
+      "mean_width_usd": 485336.91
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Paris",
+      "count": 359,
+      "empirical_coverage": 0.8663,
+      "mean_width_usd": 509703.31
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Lyon",
+      "count": 77,
+      "empirical_coverage": 0.9091,
+      "mean_width_usd": 280591.44
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "M\u00e9rignac",
+      "count": 31,
+      "empirical_coverage": 0.9355,
+      "mean_width_usd": 259173.45
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Bordeaux",
+      "count": 129,
+      "empirical_coverage": 0.9302,
+      "mean_width_usd": 349026.34
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Nice",
+      "count": 231,
+      "empirical_coverage": 0.8571,
+      "mean_width_usd": 306716.59
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Menton",
+      "count": 26,
+      "empirical_coverage": 0.8846,
+      "mean_width_usd": 283587.69
+    },
+    {
+      "segment_type": "property_type",
+      "segment_value": "independent_house",
+      "count": 1223,
+      "empirical_coverage": 0.8487,
+      "mean_width_usd": 984394.62
+    },
+    {
+      "segment_type": "property_type",
+      "segment_value": "apartment",
+      "count": 2187,
+      "empirical_coverage": 0.9218,
+      "mean_width_usd": 565988.81
+    }
+  ],
+  "test_metrics": {
+    "model_name": "XGBoost Regressor",
+    "mae_usd": 200880.67,
+    "rmse_usd": 959396.11,
+    "r2": 0.5349,
+    "median_ae_usd": 51190.34,
+    "mape_pct": 34.43,
+    "smape_pct": 20.85,
+    "cv_mae_usd": 188874.04,
+    "cv_r2": 0.6126,
+    "training_seconds": 1.333,
+    "inference_ms_per_row": 0.004,
+    "is_selected": true
+  },
+  "candidate_comparison": [
+    {
+      "model_name": "XGBoost Regressor",
+      "mae_usd": 202569.98,
+      "rmse_usd": 904272.1,
+      "r2": 0.711,
+      "median_ae_usd": 47112.75,
+      "mape_pct": 34.05,
+      "smape_pct": 20.16,
+      "cv_mae_usd": 188874.04,
+      "cv_r2": 0.6126,
+      "training_seconds": 1.333,
+      "inference_ms_per_row": 0.003,
+      "is_selected": true
+    },
+    {
+      "model_name": "Random Forest",
+      "mae_usd": 210940.22,
+      "rmse_usd": 969205.21,
+      "r2": 0.668,
+      "median_ae_usd": 47003.64,
+      "mape_pct": 34.07,
+      "smape_pct": 20.41,
+      "cv_mae_usd": 183348.01,
+      "cv_r2": 0.677,
+      "training_seconds": 1.401,
+      "inference_ms_per_row": 0.011,
+      "is_selected": false
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "mae_usd": 215263.41,
+      "rmse_usd": 976940.55,
+      "r2": 0.6627,
+      "median_ae_usd": 50755.46,
+      "mape_pct": 34.24,
+      "smape_pct": 20.79,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 6.834,
+      "inference_ms_per_row": 0.004,
+      "is_selected": false
+    },
+    {
+      "model_name": "Extra Trees",
+      "mae_usd": 212315.01,
+      "rmse_usd": 1038492.79,
+      "r2": 0.6189,
+      "median_ae_usd": 47130.74,
+      "mape_pct": 33.6,
+      "smape_pct": 20.42,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 0.851,
+      "inference_ms_per_row": 0.0108,
+      "is_selected": false
+    },
+    {
+      "model_name": "OOF Ridge Stacker (Top 4)",
+      "mae_usd": 212507.81,
+      "rmse_usd": 1044318.13,
+      "r2": 0.6146,
+      "median_ae_usd": 46331.12,
+      "mape_pct": 33.06,
+      "smape_pct": 20.09,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 12.183,
+      "inference_ms_per_row": 0.015,
+      "is_selected": false
+    },
+    {
+      "model_name": "LightGBM Regressor",
+      "mae_usd": 220009.14,
+      "rmse_usd": 1048273.8,
+      "r2": 0.6117,
+      "median_ae_usd": 48052.48,
+      "mape_pct": 33.67,
+      "smape_pct": 20.6,
+      "cv_mae_usd": 188880.15,
+      "cv_r2": 0.603,
+      "training_seconds": 0.599,
+      "inference_ms_per_row": 0.0057,
+      "is_selected": false
+    },
+    {
+      "model_name": "HistGradientBoosting",
+      "mae_usd": 213720.6,
+      "rmse_usd": 1090486.15,
+      "r2": 0.5798,
+      "median_ae_usd": 51331.82,
+      "mape_pct": 33.46,
+      "smape_pct": 20.44,
+      "cv_mae_usd": 191149.54,
+      "cv_r2": 0.5639,
+      "training_seconds": 0.763,
+      "inference_ms_per_row": 0.0033,
+      "is_selected": false
+    },
+    {
+      "model_name": "CatBoost Regressor",
+      "mae_usd": 217791.58,
+      "rmse_usd": 1124576.85,
+      "r2": 0.5531,
+      "median_ae_usd": 48747.44,
+      "mape_pct": 33.13,
+      "smape_pct": 20.53,
+      "cv_mae_usd": 189034.78,
+      "cv_r2": 0.5887,
+      "training_seconds": 1.891,
+      "inference_ms_per_row": 0.0008,
+      "is_selected": false
+    },
+    {
+      "model_name": "Quantile GBDT (Median q50)",
+      "mae_usd": 215746.88,
+      "rmse_usd": 1225511.61,
+      "r2": 0.4693,
+      "median_ae_usd": 45411.96,
+      "mape_pct": 34.65,
+      "smape_pct": 19.75,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 1.621,
+      "inference_ms_per_row": 0.0036,
+      "is_selected": false
+    },
+    {
+      "model_name": "Ridge Regression",
+      "mae_usd": 244828.51,
+      "rmse_usd": 1267654.02,
+      "r2": 0.4321,
+      "median_ae_usd": 72672.71,
+      "mape_pct": 38.3,
+      "smape_pct": 24.43,
+      "cv_mae_usd": 217252.71,
+      "cv_r2": 0.4516,
+      "training_seconds": 0.014,
+      "inference_ms_per_row": 0.0004,
+      "is_selected": false
+    },
+    {
+      "model_name": "Linear Regression",
+      "mae_usd": 244745.43,
+      "rmse_usd": 1267690.8,
+      "r2": 0.4321,
+      "median_ae_usd": 72383.71,
+      "mape_pct": 38.29,
+      "smape_pct": 24.43,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 0.02,
+      "inference_ms_per_row": 0.0005,
+      "is_selected": false
+    },
+    {
+      "model_name": "Huber Robust Regressor",
+      "mae_usd": 246173.2,
+      "rmse_usd": 1282588.61,
+      "r2": 0.4187,
+      "median_ae_usd": 71224.85,
+      "mape_pct": 39.49,
+      "smape_pct": 24.07,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 1.121,
+      "inference_ms_per_row": 0.0005,
+      "is_selected": false
+    },
+    {
+      "model_name": "Spline GAM (Ridge)",
+      "mae_usd": 238391.98,
+      "rmse_usd": 1317745.85,
+      "r2": 0.3864,
+      "median_ae_usd": 62698.03,
+      "mape_pct": 36.33,
+      "smape_pct": 22.87,
+      "cv_mae_usd": 205827.85,
+      "cv_r2": 0.4077,
+      "training_seconds": 0.08,
+      "inference_ms_per_row": 0.003,
+      "is_selected": false
+    },
+    {
+      "model_name": "Median Baseline",
+      "mae_usd": 478336.85,
+      "rmse_usd": 1705392.67,
+      "r2": -0.0278,
+      "median_ae_usd": 221683.5,
+      "mape_pct": 90.73,
+      "smape_pct": 56.14,
+      "cv_mae_usd": null,
+      "cv_r2": null,
+      "training_seconds": 0.001,
+      "inference_ms_per_row": 0.0,
+      "is_selected": false
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment_type": "property_type",
+      "segment_value": "independent_house",
+      "count": 1223,
+      "mae_usd": 276930.31,
+      "rmse_usd": 641474.09,
+      "r2": 0.6208
+    },
+    {
+      "segment_type": "property_type",
+      "segment_value": "apartment",
+      "count": 2187,
+      "mae_usd": 158352.68,
+      "rmse_usd": 1097749.37,
+      "r2": 0.4992
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "New York",
+      "count": 1017,
+      "mae_usd": 507324.49,
+      "rmse_usd": 1711171.64,
+      "r2": 0.4707
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Singapore",
+      "count": 1014,
+      "mae_usd": 25736.65,
+      "rmse_usd": 36904.0,
+      "r2": 0.9236
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Paris",
+      "count": 359,
+      "mae_usd": 127693.19,
+      "rmse_usd": 225633.02,
+      "r2": 0.6738
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Tassin-La-Demi-Lune",
+      "count": 16,
+      "mae_usd": 32836.53,
+      "rmse_usd": 37989.97,
+      "r2": 0.7693
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Lyon",
+      "count": 77,
+      "mae_usd": 68087.84,
+      "rmse_usd": 99439.48,
+      "r2": 0.7101
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Caluire-Et-Cuire",
+      "count": 23,
+      "mae_usd": 54531.19,
+      "rmse_usd": 87179.99,
+      "r2": 0.7907
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Villefranche-Sur-Sa\u00f4ne",
+      "count": 19,
+      "mae_usd": 29001.99,
+      "rmse_usd": 35562.44,
+      "r2": 0.6945
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Oullins",
+      "count": 13,
+      "mae_usd": 91289.05,
+      "rmse_usd": 152770.33,
+      "r2": 0.4347
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "B\u00e8gles",
+      "count": 14,
+      "mae_usd": 21924.94,
+      "rmse_usd": 33471.47,
+      "r2": 0.2915
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Gradignan",
+      "count": 16,
+      "mae_usd": 79543.54,
+      "rmse_usd": 201041.72,
+      "r2": 0.3591
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "M\u00e9rignac",
+      "count": 31,
+      "mae_usd": 41242.57,
+      "rmse_usd": 63851.26,
+      "r2": 0.7215
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Bordeaux",
+      "count": 129,
+      "mae_usd": 75864.9,
+      "rmse_usd": 124705.6,
+      "r2": 0.8076
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Eysines",
+      "count": 12,
+      "mae_usd": 44703.99,
+      "rmse_usd": 71817.96,
+      "r2": 0.8255
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Talence",
+      "count": 24,
+      "mae_usd": 50536.94,
+      "rmse_usd": 59300.56,
+      "r2": 0.7723
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Pessac",
+      "count": 22,
+      "mae_usd": 71994.87,
+      "rmse_usd": 122412.49,
+      "r2": 0.4305
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Saint-M\u00e9dard-En-Jalles",
+      "count": 13,
+      "mae_usd": 132555.24,
+      "rmse_usd": 205651.31,
+      "r2": 0.0791
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Nice",
+      "count": 231,
+      "mae_usd": 91282.93,
+      "rmse_usd": 188936.61,
+      "r2": 0.6367
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Menton",
+      "count": 26,
+      "mae_usd": 92519.33,
+      "rmse_usd": 137847.24,
+      "r2": 0.5419
+    },
+    {
+      "segment_type": "city",
+      "segment_value": "Roquebrune-Cap-Martin",
+      "count": 12,
+      "mae_usd": 1101616.24,
+      "rmse_usd": 3155281.32,
+      "r2": 0.375
+    },
+    {
+      "segment_type": "price_range",
+      "segment_value": "$350K\u2013$750K",
+      "count": 1390,
+      "mae_usd": 102629.67,
+      "rmse_usd": 627402.62,
+      "r2": -32.9331
+    },
+    {
+      "segment_type": "price_range",
+      "segment_value": "$750K\u2013$1.5M",
+      "count": 655,
+      "mae_usd": 207312.89,
+      "rmse_usd": 366626.8,
+      "r2": -2.101
+    },
+    {
+      "segment_type": "price_range",
+      "segment_value": "Over $1.5M",
+      "count": 227,
+      "mae_usd": 1461023.05,
+      "rmse_usd": 3306860.37,
+      "r2": 0.4438
+    },
+    {
+      "segment_type": "price_range",
+      "segment_value": "Under $350K",
+      "count": 1138,
+      "mae_usd": 65822.21,
+      "rmse_usd": 136460.69,
+      "r2": -1.7796
+    }
+  ],
+  "generalization_diagnostics": {
+    "unseen_locality_split": {
+      "test_records": 3717,
+      "unique_unseen_localities": 86,
+      "mae_usd": 237840.21,
+      "rmse_usd": 654838.82,
+      "r2": 0.4832,
+      "median_ae_usd": 102730.12,
+      "mape_pct": 44.89,
+      "smape_pct": 27.88
+    },
+    "temporal_forward_split": {
+      "cutoff_date": "2026-10-09",
+      "test_records": 3479,
+      "mae_usd": 451750.95,
+      "rmse_usd": 2269285.51,
+      "r2": 0.1872,
+      "median_ae_usd": 111599.38,
+      "mape_pct": 30.08,
+      "smape_pct": 22.68
+    }
+  },
+  "global_feature_importance": [
+    {
+      "feature": "area_sqft",
+      "display_name": "Property Usable Area (sq ft)",
+      "importance": 0.4323
+    },
+    {
+      "feature": "locality_te_log_price",
+      "display_name": "Locality Market Price Level",
+      "importance": 0.225
+    },
+    {
+      "feature": "locality_te_log_ppsf",
+      "display_name": "Locality Price-per-SqFt Level",
+      "importance": 0.0979
+    },
+    {
+      "feature": "city_te_log_ppsf",
+      "display_name": "City Price-per-SqFt Level",
+      "importance": 0.0482
+    },
+    {
+      "feature": "log_area_sqft",
+      "display_name": "Log Property Area",
+      "importance": 0.0461
+    },
+    {
+      "feature": "property_age_years",
+      "display_name": "Property Age (Years)",
+      "importance": 0.0404
+    },
+    {
+      "feature": "property_type_cat",
+      "display_name": "Property Type",
+      "importance": 0.0214
+    },
+    {
+      "feature": "city_te_log_price",
+      "display_name": "City Market Price Level",
+      "importance": 0.0207
+    },
+    {
+      "feature": "tx_month",
+      "display_name": "Market Month",
+      "importance": 0.0128
+    },
+    {
+      "feature": "longitude",
+      "display_name": "Geographic Longitude",
+      "importance": 0.0112
+    },
+    {
+      "feature": "country_te_log_price",
+      "display_name": "Country Market Price Baseline",
+      "importance": 0.0079
+    },
+    {
+      "feature": "bedrooms_per_1000sqft",
+      "display_name": "Bedroom Density (per 1,000 sq ft)",
+      "importance": 0.0074
+    },
+    {
+      "feature": "city_cat",
+      "display_name": "City",
+      "importance": 0.0073
+    },
+    {
+      "feature": "latitude",
+      "display_name": "Geographic Latitude",
+      "importance": 0.0067
+    },
+    {
+      "feature": "amenity_count",
+      "display_name": "Amenity Score",
+      "importance": 0.0044
+    }
+  ],
+  "feature_schema": {
+    "feature_count": 32,
+    "numeric_features": [
+      "area_sqft",
+      "log_area_sqft",
+      "bedrooms",
+      "bathrooms",
+      "property_age_years",
+      "floor_number",
+      "total_floors",
+      "bedrooms_per_1000sqft",
+      "floor_ratio",
+      "has_coordinates",
+      "has_bedrooms_info",
+      "has_age_info",
+      "latitude",
+      "longitude",
+      "tx_year",
+      "tx_month",
+      "amenity_count",
+      "has_parking",
+      "has_balcony",
+      "has_lift",
+      "has_security",
+      "is_gated_community",
+      "country_te_log_price",
+      "city_te_log_price",
+      "city_te_log_ppsf",
+      "locality_te_log_price",
+      "locality_te_log_ppsf"
+    ],
+    "categorical_features": [
+      "country_cat",
+      "city_cat",
+      "property_type_cat",
+      "furnishing_cat",
+      "geo_cluster_cat"
+    ],
+    "known_countries": 3,
+    "known_cities": 287,
+    "known_localities": 532
+  },
+  "drift_status": {
+    "status": "healthy",
+    "last_checked_at": "2026-12-18T04:01:57.254712+00:00",
+    "notes": "Baseline reference calibrated on 23,189 verified transaction records."
+  }
+}

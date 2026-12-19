@@ -1,0 +1,47 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / pnpm
+node_modules/
+dist/
+build/
+.output/
+.wxt/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Local runtime databases & artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+catboost_info/
+ml/datasets/raw/*.csv
+ml/datasets/raw/*.gz
+ml/datasets/raw/*.json
+ml/model_registry/*.joblib
+ml/model_registry/*.cbm
+!ml/model_registry/.gitkeep
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Logs & test artifacts
+playwright-report/
+test-results/
+coverage/
+*.log

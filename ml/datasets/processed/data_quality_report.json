@@ -1,0 +1,1368 @@
+{
+  "total_imported_records": 24000,
+  "unique_property_records": 23976,
+  "duplicate_records": 24,
+  "validated_records": 23189,
+  "rejected_records": 811,
+  "missing_price_records": 0,
+  "incomplete_location_records": 0,
+  "usable_ml_records": 23189,
+  "meets_5000_threshold": true,
+  "earliest_collection_date": "2026-12-18T03:27:38.726476+00:00",
+  "latest_collection_date": "2026-12-18T03:28:06.744794+00:00",
+  "earliest_transaction_date": "2024-01-02",
+  "latest_transaction_date": "2026-12-01",
+  "records_by_city": [
+    {
+      "name": "Singapore",
+      "count": 7478
+    },
+    {
+      "name": "New York",
+      "count": 6870
+    },
+    {
+      "name": "Paris",
+      "count": 2137
+    },
+    {
+      "name": "Nice",
+      "count": 1459
+    },
+    {
+      "name": "Bordeaux",
+      "count": 866
+    },
+    {
+      "name": "Lyon",
+      "count": 567
+    },
+    {
+      "name": "M\u00e9rignac",
+      "count": 228
+    },
+    {
+      "name": "Menton",
+      "count": 186
+    },
+    {
+      "name": "Pessac",
+      "count": 157
+    },
+    {
+      "name": "Talence",
+      "count": 142
+    },
+    {
+      "name": "Caluire-Et-Cuire",
+      "count": 132
+    },
+    {
+      "name": "Roquebrune-Cap-Martin",
+      "count": 112
+    },
+    {
+      "name": "Villefranche-Sur-Sa\u00f4ne",
+      "count": 110
+    },
+    {
+      "name": "Villenave-D'Ornon",
+      "count": 96
+    },
+    {
+      "name": "Le Bouscat",
+      "count": 89
+    },
+    {
+      "name": "Oullins",
+      "count": 81
+    },
+    {
+      "name": "B\u00e8gles",
+      "count": 81
+    },
+    {
+      "name": "Tassin-La-Demi-Lune",
+      "count": 74
+    },
+    {
+      "name": "Eysines",
+      "count": 72
+    },
+    {
+      "name": "Saint-M\u00e9dard-En-Jalles",
+      "count": 68
+    },
+    {
+      "name": "Beausoleil",
+      "count": 65
+    },
+    {
+      "name": "Gradignan",
+      "count": 63
+    },
+    {
+      "name": "Bruges",
+      "count": 61
+    },
+    {
+      "name": "Lacanau",
+      "count": 61
+    },
+    {
+      "name": "Saint-Genis-Laval",
+      "count": 46
+    },
+    {
+      "name": "Francheville",
+      "count": 44
+    },
+    {
+      "name": "Villefranche-Sur-Mer",
+      "count": 42
+    },
+    {
+      "name": "Sainte-Foy-L\u00e8s-Lyon",
+      "count": 40
+    },
+    {
+      "name": "\u00c9cully",
+      "count": 39
+    },
+    {
+      "name": "Le Haillan",
+      "count": 38
+    },
+    {
+      "name": "Craponne",
+      "count": 34
+    },
+    {
+      "name": "Rillieux-La-Pape",
+      "count": 31
+    },
+    {
+      "name": "Tarare",
+      "count": 29
+    },
+    {
+      "name": "Givors",
+      "count": 28
+    },
+    {
+      "name": "Beaulieu-Sur-Mer",
+      "count": 28
+    },
+    {
+      "name": "Champagne-Au-Mont-D'Or",
+      "count": 26
+    },
+    {
+      "name": "Brignais",
+      "count": 26
+    },
+    {
+      "name": "Le Taillan-M\u00e9doc",
+      "count": 26
+    },
+    {
+      "name": "La Trinit\u00e9",
+      "count": 26
+    },
+    {
+      "name": "Pierre-B\u00e9nite",
+      "count": 24
+    },
+    {
+      "name": "Grigny",
+      "count": 24
+    },
+    {
+      "name": "Belleville-En-Beaujolais",
+      "count": 23
+    },
+    {
+      "name": "Cestas",
+      "count": 23
+    },
+    {
+      "name": "Blanquefort",
+      "count": 22
+    },
+    {
+      "name": "Saint-Georges-De-Reneins",
+      "count": 21
+    },
+    {
+      "name": "Isola",
+      "count": 21
+    },
+    {
+      "name": "Fontaines-Sur-Sa\u00f4ne",
+      "count": 20
+    },
+    {
+      "name": "Saint-Jean-D'Illac",
+      "count": 20
+    },
+    {
+      "name": "Saint-\u00c9tienne-De-Tin\u00e9e",
+      "count": 20
+    },
+    {
+      "name": "Chaponost",
+      "count": 19
+    },
+    {
+      "name": "La Mulati\u00e8re",
+      "count": 18
+    },
+    {
+      "name": "Genay",
+      "count": 17
+    },
+    {
+      "name": "Parempuyre",
+      "count": 17
+    },
+    {
+      "name": "Sospel",
+      "count": 17
+    },
+    {
+      "name": "L'Arbresle",
+      "count": 16
+    },
+    {
+      "name": "Dardilly",
+      "count": 16
+    },
+    {
+      "name": "Brindas",
+      "count": 16
+    },
+    {
+      "name": "Neuville-Sur-Sa\u00f4ne",
+      "count": 16
+    },
+    {
+      "name": "Sathonay-Camp",
+      "count": 16
+    },
+    {
+      "name": "Cap-D'Ail",
+      "count": 16
+    },
+    {
+      "name": "P\u00e9one",
+      "count": 16
+    },
+    {
+      "name": "Gleiz\u00e9",
+      "count": 15
+    },
+    {
+      "name": "Beauvallon",
+      "count": 14
+    },
+    {
+      "name": "Mornant",
+      "count": 14
+    },
+    {
+      "name": "Irigny",
+      "count": 14
+    },
+    {
+      "name": "Castelnau-De-M\u00e9doc",
+      "count": 14
+    },
+    {
+      "name": "\u00c8ze",
+      "count": 14
+    },
+    {
+      "name": "La Tour-De-Salvagny",
+      "count": 13
+    },
+    {
+      "name": "Amplepuis",
+      "count": 13
+    },
+    {
+      "name": "Thizy-Les-Bourgs",
+      "count": 13
+    },
+    {
+      "name": "Tende",
+      "count": 13
+    },
+    {
+      "name": "Anse",
+      "count": 12
+    },
+    {
+      "name": "Condrieu",
+      "count": 12
+    },
+    {
+      "name": "Cours",
+      "count": 12
+    },
+    {
+      "name": "Gr\u00e9zieu-La-Varenne",
+      "count": 12
+    },
+    {
+      "name": "Sainte-Foy-L'Argenti\u00e8re",
+      "count": 12
+    },
+    {
+      "name": "Millery",
+      "count": 12
+    },
+    {
+      "name": "Breil-Sur-Roya",
+      "count": 12
+    },
+    {
+      "name": "Soucieu-En-Jarrest",
+      "count": 11
+    },
+    {
+      "name": "Vernaison",
+      "count": 11
+    },
+    {
+      "name": "Arnas",
+      "count": 11
+    },
+    {
+      "name": "Belv\u00e9d\u00e8re",
+      "count": 11
+    },
+    {
+      "name": "Vaugneray",
+      "count": 10
+    },
+    {
+      "name": "Charbonni\u00e8res-Les-Bains",
+      "count": 10
+    },
+    {
+      "name": "Lentilly",
+      "count": 10
+    },
+    {
+      "name": "Chasselay",
+      "count": 9
+    },
+    {
+      "name": "Quincieux",
+      "count": 9
+    },
+    {
+      "name": "Pollionnay",
+      "count": 9
+    },
+    {
+      "name": "Fleurieux-Sur-L'Arbresle",
+      "count": 9
+    },
+    {
+      "name": "Macau",
+      "count": 9
+    },
+    {
+      "name": "La Turbie",
+      "count": 9
+    },
+    {
+      "name": "Saint-Andr\u00e9-De-La-Roche",
+      "count": 9
+    },
+    {
+      "name": "Saint-Genis-Les-Olli\u00e8res",
+      "count": 8
+    },
+    {
+      "name": "Limonest",
+      "count": 8
+    },
+    {
+      "name": "Val D'Oingt",
+      "count": 8
+    },
+    {
+      "name": "Lozanne",
+      "count": 8
+    },
+    {
+      "name": "Marcy-L'\u00c9toile",
+      "count": 8
+    },
+    {
+      "name": "Ludon-M\u00e9doc",
+      "count": 8
+    },
+    {
+      "name": "Martignas-Sur-Jalle",
+      "count": 8
+    },
+    {
+      "name": "Valdeblore",
+      "count": 8
+    },
+    {
+      "name": "Montanay",
+      "count": 7
+    },
+    {
+      "name": "Saint-Didier-Au-Mont-D'Or",
+      "count": 7
+    },
+    {
+      "name": "Courzieu",
+      "count": 7
+    },
+    {
+      "name": "Can\u00e9jan",
+      "count": 7
+    },
+    {
+      "name": "Saint-Jean-Cap-Ferrat",
+      "count": 7
+    },
+    {
+      "name": "Levens",
+      "count": 7
+    },
+    {
+      "name": "Loire-Sur-Rh\u00f4ne",
+      "count": 6
+    },
+    {
+      "name": "Bessenay",
+      "count": 6
+    },
+    {
+      "name": "Porte Des Pierres Dor\u00e9es",
+      "count": 6
+    },
+    {
+      "name": "Beaujeu",
+      "count": 6
+    },
+    {
+      "name": "Collonges-Au-Mont-D'Or",
+      "count": 6
+    },
+    {
+      "name": "Charly",
+      "count": 6
+    },
+    {
+      "name": "Saint-Symphorien-Sur-Coise",
+      "count": 6
+    },
+    {
+      "name": "Vindry-Sur-Turdine",
+      "count": 6
+    },
+    {
+      "name": "Saint-Germain-Au-Mont-D'Or",
+      "count": 6
+    },
+    {
+      "name": "Margaux-Cantenac",
+      "count": 6
+    },
+    {
+      "name": "Cussac-Fort-M\u00e9doc",
+      "count": 6
+    },
+    {
+      "name": "Saint-Aubin-De-M\u00e9doc",
+      "count": 6
+    },
+    {
+      "name": "L'Escar\u00e8ne",
+      "count": 6
+    },
+    {
+      "name": "Lantosque",
+      "count": 6
+    },
+    {
+      "name": "Saorge",
+      "count": 6
+    },
+    {
+      "name": "Contes",
+      "count": 6
+    },
+    {
+      "name": "Tourrette-Levens",
+      "count": 6
+    },
+    {
+      "name": "Saint-Romain-En-Gal",
+      "count": 5
+    },
+    {
+      "name": "Saint-Cyr-Au-Mont-D'Or",
+      "count": 5
+    },
+    {
+      "name": "Deux-Grosnes",
+      "count": 5
+    },
+    {
+      "name": "Blac\u00e9",
+      "count": 5
+    },
+    {
+      "name": "Sainte-Consorce",
+      "count": 5
+    },
+    {
+      "name": "Saint-Martin-En-Haut",
+      "count": 5
+    },
+    {
+      "name": "Couzon-Au-Mont-D'Or",
+      "count": 5
+    },
+    {
+      "name": "Sainte-Colombe",
+      "count": 5
+    },
+    {
+      "name": "Poule-Les-\u00c9charmeaux",
+      "count": 5
+    },
+    {
+      "name": "Ch\u00e2tillon",
+      "count": 5
+    },
+    {
+      "name": "Taluyers",
+      "count": 5
+    },
+    {
+      "name": "Listrac-M\u00e9doc",
+      "count": 5
+    },
+    {
+      "name": "Sainte-H\u00e9l\u00e8ne",
+      "count": 5
+    },
+    {
+      "name": "Le Porge",
+      "count": 5
+    },
+    {
+      "name": "Arsac",
+      "count": 5
+    },
+    {
+      "name": "Moulis-En-M\u00e9doc",
+      "count": 5
+    },
+    {
+      "name": "Saint-Martin-V\u00e9subie",
+      "count": 5
+    },
+    {
+      "name": "La Brigue",
+      "count": 5
+    },
+    {
+      "name": "Saint-Sauveur-Sur-Tin\u00e9e",
+      "count": 5
+    },
+    {
+      "name": "Saint-Martin-Du-Var",
+      "count": 5
+    },
+    {
+      "name": "Longes",
+      "count": 4
+    },
+    {
+      "name": "Chessy",
+      "count": 4
+    },
+    {
+      "name": "Chambost-Longessaigne",
+      "count": 4
+    },
+    {
+      "name": "Limas",
+      "count": 4
+    },
+    {
+      "name": "Denic\u00e9",
+      "count": 4
+    },
+    {
+      "name": "Fleurie",
+      "count": 4
+    },
+    {
+      "name": "Les Ch\u00e8res",
+      "count": 4
+    },
+    {
+      "name": "Charentay",
+      "count": 4
+    },
+    {
+      "name": "Messimy",
+      "count": 4
+    },
+    {
+      "name": "Saint-Forgeux",
+      "count": 4
+    },
+    {
+      "name": "Saint-Laurent-De-Chamousset",
+      "count": 4
+    },
+    {
+      "name": "Pomeys",
+      "count": 4
+    },
+    {
+      "name": "Saint-Vincent-De-Reins",
+      "count": 4
+    },
+    {
+      "name": "Villi\u00e9-Morgon",
+      "count": 4
+    },
+    {
+      "name": "Le Pian-M\u00e9doc",
+      "count": 4
+    },
+    {
+      "name": "Soussans",
+      "count": 4
+    },
+    {
+      "name": "Peille",
+      "count": 4
+    },
+    {
+      "name": "Villars-Sur-Var",
+      "count": 4
+    },
+    {
+      "name": "Puget-Th\u00e9niers",
+      "count": 4
+    },
+    {
+      "name": "Guillaumes",
+      "count": 4
+    },
+    {
+      "name": "Saint-Germain-Nuelles",
+      "count": 3
+    },
+    {
+      "name": "Chabani\u00e8re",
+      "count": 3
+    },
+    {
+      "name": "Sathonay-Village",
+      "count": 3
+    },
+    {
+      "name": "Grandris",
+      "count": 3
+    },
+    {
+      "name": "Saint-Romain-En-Gier",
+      "count": 3
+    },
+    {
+      "name": "Montrottier",
+      "count": 3
+    },
+    {
+      "name": "Pommiers",
+      "count": 3
+    },
+    {
+      "name": "Sourcieux-Les-Mines",
+      "count": 3
+    },
+    {
+      "name": "Albigny-Sur-Sa\u00f4ne",
+      "count": 3
+    },
+    {
+      "name": "Frontenas",
+      "count": 3
+    },
+    {
+      "name": "Gr\u00e9zieu-Le-March\u00e9",
+      "count": 3
+    },
+    {
+      "name": "Ternand",
+      "count": 3
+    },
+    {
+      "name": "Lamure-Sur-Azergues",
+      "count": 3
+    },
+    {
+      "name": "Chazay-D'Azergues",
+      "count": 3
+    },
+    {
+      "name": "Thurins",
+      "count": 3
+    },
+    {
+      "name": "Marcy",
+      "count": 3
+    },
+    {
+      "name": "Cailloux-Sur-Fontaines",
+      "count": 3
+    },
+    {
+      "name": "Orli\u00e9nas",
+      "count": 3
+    },
+    {
+      "name": "Vourles",
+      "count": 3
+    },
+    {
+      "name": "L\u00e9tra",
+      "count": 3
+    },
+    {
+      "name": "Chambost-Alli\u00e8res",
+      "count": 3
+    },
+    {
+      "name": "Sarcey",
+      "count": 3
+    },
+    {
+      "name": "Corcelles-En-Beaujolais",
+      "count": 3
+    },
+    {
+      "name": "Avensan",
+      "count": 3
+    },
+    {
+      "name": "Gilette",
+      "count": 3
+    },
+    {
+      "name": "Roquebilli\u00e8re",
+      "count": 3
+    },
+    {
+      "name": "Luc\u00e9ram",
+      "count": 3
+    },
+    {
+      "name": "Utelle",
+      "count": 3
+    },
+    {
+      "name": "Cantaron",
+      "count": 3
+    },
+    {
+      "name": "Dommartin",
+      "count": 2
+    },
+    {
+      "name": "Cublize",
+      "count": 2
+    },
+    {
+      "name": "Juli\u00e9nas",
+      "count": 2
+    },
+    {
+      "name": "Saint-Romain-Au-Mont-D'Or",
+      "count": 2
+    },
+    {
+      "name": "Chamelet",
+      "count": 2
+    },
+    {
+      "name": "Rochetaill\u00e9e-Sur-Sa\u00f4ne",
+      "count": 2
+    },
+    {
+      "name": "Odenas",
+      "count": 2
+    },
+    {
+      "name": "Aigueperse",
+      "count": 2
+    },
+    {
+      "name": "Villechen\u00e8ve",
+      "count": 2
+    },
+    {
+      "name": "\u00c9meringes",
+      "count": 2
+    },
+    {
+      "name": "Marcilly-D'Azergues",
+      "count": 2
+    },
+    {
+      "name": "R\u00e9gni\u00e9-Durette",
+      "count": 2
+    },
+    {
+      "name": "Bully",
+      "count": 2
+    },
+    {
+      "name": "Cerci\u00e9",
+      "count": 2
+    },
+    {
+      "name": "Tr\u00e8ves",
+      "count": 2
+    },
+    {
+      "name": "Ranchal",
+      "count": 2
+    },
+    {
+      "name": "Longessaigne",
+      "count": 2
+    },
+    {
+      "name": "Chaussan",
+      "count": 2
+    },
+    {
+      "name": "Sainte-Catherine",
+      "count": 2
+    },
+    {
+      "name": "Moranc\u00e9",
+      "count": 2
+    },
+    {
+      "name": "Quinci\u00e9-En-Beaujolais",
+      "count": 2
+    },
+    {
+      "name": "Curis-Au-Mont-D'Or",
+      "count": 2
+    },
+    {
+      "name": "Le Perr\u00e9on",
+      "count": 2
+    },
+    {
+      "name": "Salles-Arbuissonnas-En-Beaujolais",
+      "count": 2
+    },
+    {
+      "name": "Saint-\u00c9tienne-Des-Oulli\u00e8res",
+      "count": 2
+    },
+    {
+      "name": "Marchampt",
+      "count": 2
+    },
+    {
+      "name": "Larajasse",
+      "count": 2
+    },
+    {
+      "name": "Rontalon",
+      "count": 2
+    },
+    {
+      "name": "Valsonne",
+      "count": 2
+    },
+    {
+      "name": "\u00c9chalas",
+      "count": 2
+    },
+    {
+      "name": "Fleurieu-Sur-Sa\u00f4ne",
+      "count": 2
+    },
+    {
+      "name": "Haute-Rivoire",
+      "count": 2
+    },
+    {
+      "name": "Bibost",
+      "count": 2
+    },
+    {
+      "name": "Fontaines-Saint-Martin",
+      "count": 2
+    },
+    {
+      "name": "Le Breuil",
+      "count": 2
+    },
+    {
+      "name": "Sain-Bel",
+      "count": 2
+    },
+    {
+      "name": "Aveize",
+      "count": 2
+    },
+    {
+      "name": "Labarde",
+      "count": 2
+    },
+    {
+      "name": "Lamarque",
+      "count": 2
+    },
+    {
+      "name": "Arcins",
+      "count": 2
+    },
+    {
+      "name": "Blausasc",
+      "count": 2
+    },
+    {
+      "name": "Roubion",
+      "count": 2
+    },
+    {
+      "name": "Saint-Martin-D'Entraunes",
+      "count": 2
+    },
+    {
+      "name": "Bendejun",
+      "count": 2
+    },
+    {
+      "name": "Castellar",
+      "count": 2
+    },
+    {
+      "name": "Aspremont",
+      "count": 2
+    },
+    {
+      "name": "Beuil",
+      "count": 2
+    },
+    {
+      "name": "Toudon",
+      "count": 2
+    },
+    {
+      "name": "Saint-Blaise",
+      "count": 2
+    },
+    {
+      "name": "Tou\u00ebt-De-L'Escar\u00e8ne",
+      "count": 2
+    },
+    {
+      "name": "Gorbio",
+      "count": 2
+    },
+    {
+      "name": "Drap",
+      "count": 2
+    },
+    {
+      "name": "Peillon",
+      "count": 2
+    },
+    {
+      "name": "Savigny",
+      "count": 1
+    },
+    {
+      "name": "Saint-Jean-La-Bussi\u00e8re",
+      "count": 1
+    },
+    {
+      "name": "Chiroubles",
+      "count": 1
+    },
+    {
+      "name": "Tupin-Et-Semons",
+      "count": 1
+    },
+    {
+      "name": "Rivolet",
+      "count": 1
+    },
+    {
+      "name": "Saint-Didier-Sur-Beaujeu",
+      "count": 1
+    },
+    {
+      "name": "Charnay",
+      "count": 1
+    },
+    {
+      "name": "Saint-Marcel-L'\u00c9clair\u00e9",
+      "count": 1
+    },
+    {
+      "name": "Poleymieux-Au-Mont-D'Or",
+      "count": 1
+    },
+    {
+      "name": "Alix",
+      "count": 1
+    },
+    {
+      "name": "Lissieu",
+      "count": 1
+    },
+    {
+      "name": "Chevinay",
+      "count": 1
+    },
+    {
+      "name": "Saint-Cl\u00e9ment-Sur-Valsonne",
+      "count": 1
+    },
+    {
+      "name": "Saint-Pierre-La-Palud",
+      "count": 1
+    },
+    {
+      "name": "Sainte-Paule",
+      "count": 1
+    },
+    {
+      "name": "La Chapelle-Sur-Coise",
+      "count": 1
+    },
+    {
+      "name": "Civrieux-D'Azergues",
+      "count": 1
+    },
+    {
+      "name": "Cenves",
+      "count": 1
+    },
+    {
+      "name": "Saint-Bonnet-Le-Troncy",
+      "count": 1
+    },
+    {
+      "name": "Belmont-D'Azergues",
+      "count": 1
+    },
+    {
+      "name": "Taponas",
+      "count": 1
+    },
+    {
+      "name": "Vauxrenard",
+      "count": 1
+    },
+    {
+      "name": "Montromant",
+      "count": 1
+    },
+    {
+      "name": "Saint-Julien-Sur-Bibost",
+      "count": 1
+    },
+    {
+      "name": "Ronno",
+      "count": 1
+    },
+    {
+      "name": "Duerne",
+      "count": 1
+    },
+    {
+      "name": "Ville-Sur-Jarnioux",
+      "count": 1
+    },
+    {
+      "name": "L\u00e9gny",
+      "count": 1
+    },
+    {
+      "name": "Lanci\u00e9",
+      "count": 1
+    },
+    {
+      "name": "Montagny",
+      "count": 1
+    },
+    {
+      "name": "Montmelas-Saint-Sorlin",
+      "count": 1
+    },
+    {
+      "name": "Saint-Laurent-D'Agny",
+      "count": 1
+    },
+    {
+      "name": "Souzy",
+      "count": 1
+    },
+    {
+      "name": "Cogny",
+      "count": 1
+    },
+    {
+      "name": "Saint-Cyr-Sur-Le-Rh\u00f4ne",
+      "count": 1
+    },
+    {
+      "name": "Saint-Cl\u00e9ment-Les-Places",
+      "count": 1
+    },
+    {
+      "name": "Amb\u00e9rieux",
+      "count": 1
+    },
+    {
+      "name": "Theiz\u00e9",
+      "count": 1
+    },
+    {
+      "name": "Claveisolles",
+      "count": 1
+    },
+    {
+      "name": "Saint-Bonnet-Des-Bruy\u00e8res",
+      "count": 1
+    },
+    {
+      "name": "\u00c9veux",
+      "count": 1
+    },
+    {
+      "name": "Lucenay",
+      "count": 1
+    },
+    {
+      "name": "Lachassagne",
+      "count": 1
+    },
+    {
+      "name": "Saint-V\u00e9rand",
+      "count": 1
+    },
+    {
+      "name": "Ch\u00e9nas",
+      "count": 1
+    },
+    {
+      "name": "Saint-Lager",
+      "count": 1
+    },
+    {
+      "name": "Coise",
+      "count": 1
+    },
+    {
+      "name": "Yzeron",
+      "count": 1
+    },
+    {
+      "name": "Le Temple",
+      "count": 1
+    },
+    {
+      "name": "Salaunes",
+      "count": 1
+    },
+    {
+      "name": "Sigale",
+      "count": 1
+    },
+    {
+      "name": "Moulinet",
+      "count": 1
+    },
+    {
+      "name": "Tou\u00ebt-Sur-Var",
+      "count": 1
+    },
+    {
+      "name": "La Boll\u00e8ne-V\u00e9subie",
+      "count": 1
+    },
+    {
+      "name": "Pierlas",
+      "count": 1
+    },
+    {
+      "name": "La Roquette-Sur-Var",
+      "count": 1
+    },
+    {
+      "name": "Coaraze",
+      "count": 1
+    },
+    {
+      "name": "Ch\u00e2teauneuf-Villevieille",
+      "count": 1
+    },
+    {
+      "name": "Falicon",
+      "count": 1
+    },
+    {
+      "name": "La Croix-Sur-Roudoule",
+      "count": 1
+    },
+    {
+      "name": "Saint-Antonin",
+      "count": 1
+    },
+    {
+      "name": "Massoins",
+      "count": 1
+    },
+    {
+      "name": "Villeneuve-D'Entraunes",
+      "count": 1
+    },
+    {
+      "name": "Colomars",
+      "count": 1
+    },
+    {
+      "name": "Bonson",
+      "count": 1
+    },
+    {
+      "name": "Sauze",
+      "count": 1
+    },
+    {
+      "name": "Venanson",
+      "count": 1
+    },
+    {
+      "name": "Bairols",
+      "count": 1
+    },
+    {
+      "name": "Entraunes",
+      "count": 1
+    },
+    {
+      "name": "Roquest\u00e9ron",
+      "count": 1
+    },
+    {
+      "name": "Sainte-Agn\u00e8s",
+      "count": 1
+    },
+    {
+      "name": "Clans",
+      "count": 1
+    },
+    {
+      "name": "Ilonse",
+      "count": 1
+    },
+    {
+      "name": "La Tour",
+      "count": 1
+    }
+  ],
+  "records_by_property_type": [
+    {
+      "name": "apartment",
+      "count": 15118
+    },
+    {
+      "name": "independent_house",
+      "count": 8071
+    }
+  ],
+  "records_by_source": [
+    {
+      "name": "France Geo-DVF (data.gouv.fr)",
+      "count": 8841,
+      "price_category": "verified_transaction"
+    },
+    {
+      "name": "NYC DOF Rolling Sales",
+      "count": 6870,
+      "price_category": "verified_transaction"
+    },
+    {
+      "name": "Singapore HDB Resale (data.gov.sg)",
+      "count": 7478,
+      "price_category": "verified_transaction"
+    }
+  ],
+  "rejection_reasons": [
+    {
+      "reason": "unsupported_property_type",
+      "count": 518
+    },
+    {
+      "reason": "invalid_area_range",
+      "count": 135
+    },
+    {
+      "reason": "extreme_price_outlier",
+      "count": 102
+    },
+    {
+      "reason": "extreme_price_per_sqft_outlier",
+      "count": 32
+    },
+    {
+      "reason": "duplicate_content_fingerprint",
+      "count": 24
+    }
+  ],
+  "sources_metadata": [
+    {
+      "source_name": "NYC DOF Rolling Sales",
+      "license": "NYC Open Data Public Domain",
+      "homepage": "https://data.cityofnewyork.us/City-Government/NYC-Citywide-Rolling-Calendar-Sales/usep-8jbt",
+      "price_category": "verified_transaction",
+      "fetched_rows": 7500,
+      "status": "success"
+    },
+    {
+      "source_name": "Singapore HDB Resale (data.gov.sg)",
+      "license": "Singapore Open Data Licence",
+      "homepage": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view",
+      "price_category": "verified_transaction",
+      "fetched_rows": 7500,
+      "status": "success"
+    },
+    {
+      "source_name": "France Geo-DVF (data.gouv.fr)",
+      "license": "Licence Ouverte 2.0",
+      "homepage": "https://files.data.gouv.fr/geo-dvf/latest/",
+      "price_category": "verified_transaction",
+      "fetched_rows": 9000,
+      "status": "success"
+    }
+  ]
+}
