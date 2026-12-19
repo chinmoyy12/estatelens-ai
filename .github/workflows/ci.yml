@@ -32,8 +32,10 @@ jobs:
           node-version: "22"
           cache: pnpm
       - run: pnpm install
+      - run: pnpm --filter @estatelens/extension exec wxt prepare
       - run: pnpm typecheck
       - run: pnpm lint
       - run: pnpm test
       - run: pnpm build
+      - run: pnpm build:ext:edge
       - run: pnpm build:ext:firefox
