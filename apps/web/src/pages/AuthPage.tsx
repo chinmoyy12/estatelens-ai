@@ -10,6 +10,8 @@ import { BrandLogo } from '../components/BrandLogo';
 
 const DEMO_EMAIL = 'demo@estatelens.ai';
 const DEMO_PASS = 'EstateLens#2026!';
+const GUEST_EMAIL = 'guest@estatelens.ai';
+const GUEST_PASS = 'GuestAccess#2026!';
 
 export function AuthPage() {
   const [mode, setMode] = useState<'login' | 'register'>('login');
@@ -47,16 +49,16 @@ export function AuthPage() {
     }
   });
 
-  const handleDemoSignIn = async () => {
+  const signInQuick = async (emailVal: string, passVal: string) => {
     setMode('login');
     setError(null);
-    loginForm.setValue('email', DEMO_EMAIL);
-    loginForm.setValue('password', DEMO_PASS);
+    loginForm.setValue('email', emailVal);
+    loginForm.setValue('password', passVal);
     try {
-      await login(DEMO_EMAIL, DEMO_PASS);
+      await login(emailVal, passVal);
       navigate('/');
     } catch (e) {
-      setError(e instanceof Error ? e.message : 'Demo login failed');
+      setError(e instanceof Error ? e.message : 'Quick login failed');
     }
   };
 
@@ -116,24 +118,33 @@ export function AuthPage() {
 
       {mode === 'login' ? (
         <div className="mt-5 space-y-4">
-          <div className="rounded-xl border border-teal-200/80 bg-teal-50/70 p-3.5 text-xs dark:border-teal-800/60 dark:bg-teal-950/30">
-            <div className="flex items-center justify-between gap-2 font-semibold text-teal-900 dark:text-teal-300">
+          <div className="space-y-2.5 rounded-xl border border-teal-200/80 bg-teal-50/70 p-3.5 text-xs dark:border-teal-800/60 dark:bg-teal-950/30">
+            <div className="flex flex-wrap items-center justify-between gap-2 font-semibold text-teal-900 dark:text-teal-300">
               <span className="inline-flex items-center gap-1.5">
-                <KeyRound className="h-3.5 w-3.5" /> Checking / Demo Credentials
+                <KeyRound className="h-3.5 w-3.5" /> Public Guest & Demo Access
               </span>
-              <button
-                type="button"
-                onClick={() => void handleDemoSignIn()}
-                className="rounded-md bg-[#102A43] px-2.5 py-1 text-[11px] font-semibold text-white transition hover:bg-[#1E3A5F]"
-              >
-                1-Click Demo Sign In
-              </button>
+              <div className="flex items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => void signInQuick(GUEST_EMAIL, GUEST_PASS)}
+                  className="rounded-md border border-[#102A43] bg-white px-2.5 py-1 text-[11px] font-semibold text-[#102A43] transition hover:bg-slate-100 dark:bg-slate-900 dark:text-teal-300 dark:border-teal-600"
+                >
+                  Continue as Guest
+                </button>
+                <button
+                  type="button"
+                  onClick={() => void signInQuick(DEMO_EMAIL, DEMO_PASS)}
+                  className="rounded-md bg-[#102A43] px-2.5 py-1 text-[11px] font-semibold text-white transition hover:bg-[#1E3A5F]"
+                >
+                  1-Click Demo Sign In
+                </button>
+              </div>
             </div>
-            <div className="mt-2 grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5 font-mono text-[11px] text-slate-700 dark:text-slate-300">
-              <span className="text-slate-500">Email:</span>
-              <span>{DEMO_EMAIL}</span>
-              <span className="text-slate-500">Password:</span>
-              <span>{DEMO_PASS}</span>
+            <div className="grid grid-cols-[auto_1fr] gap-x-2 gap-y-0.5 font-mono text-[11px] text-slate-700 dark:text-slate-300">
+              <span className="text-slate-500">Guest:</span>
+              <span>{GUEST_EMAIL} / {GUEST_PASS}</span>
+              <span className="text-slate-500">Demo:</span>
+              <span>{DEMO_EMAIL} / {DEMO_PASS}</span>
             </div>
           </div>
           <form onSubmit={onLogin} className="space-y-4">

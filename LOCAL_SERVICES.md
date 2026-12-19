@@ -13,11 +13,11 @@
 | Edge MV3 Extension Bundle | `apps/extension/.output/edge-mv3` | Load unpacked in Edge (`edge://extensions`) |
 | Firefox MV2 Extension Bundle | `apps/extension/.output/firefox-mv2` | Load temporary add-on in Firefox (`about:debugging`) |
 
-## 2. Ready-to-Use Checking / Demo Sign-In Credentials
+## 2. Ready-to-Use Public Guest & Checking Credentials
 
-- **Email:** `demo@estatelens.ai`
-- **Password:** `EstateLens#2026!`
-- **Notes:** Seeded idempotently on API startup with saved benchmarks and a multi-market portfolio (`Global Residential Benchmark Watchlist`), plus 1-click sign-in buttons on both `/auth` and the Browser Extension `Account` tab.
+- **Public Guest Access:** `guest@estatelens.ai` / `GuestAccess#2026!` (**Continue as Guest** button on `/auth`)
+- **Demo Analyst Access:** `demo@estatelens.ai` / `EstateLens#2026!` (**1-Click Demo Sign In** button on `/auth`)
+- **Notes:** Both accounts are seeded idempotently on API startup (and supported natively on GitHub Pages Live Preview) with saved property benchmarks and sample portfolios, plus 1-click fill buttons in the Browser Extension `Account` tab.
 
 ## 3. Starting Services Manually (Windows PowerShell)
 

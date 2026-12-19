@@ -127,10 +127,13 @@ Models are evaluated using leakage-safe group splits (`16,288` train / `3,491` v
 
 ## Quick Start
 
-### 1. Checking / Demo Login Credentials
-Use the **1-Click Demo Sign In** button on `/auth` (or in the Extension **Account** tab):
-- **Email:** `demo@estatelens.ai`
-- **Password:** `EstateLens#2026!`
+### 1. Public Guest & Demo Login Credentials
+Both accounts work **live on [GitHub Pages](https://chinmoyy12.github.io/estatelens-ai/auth)** (via browser session persistence) AND against a **local FastAPI backend** (via 1-click buttons on `/auth` and the Extension **Account** tab):
+
+| Access Tier | Email | Password | Pre-Seeded Content |
+|---|---|---|---|
+| **Public Guest** | `guest@estatelens.ai` | `GuestAccess#2026!` | Sample Saved Benchmarks, Public Guest Watchlist Portfolio, Preferences |
+| **Demo Analyst** | `demo@estatelens.ai` | `EstateLens#2026!` | Global Residential Benchmark Watchlist, Saved Properties, Preferences |
 
 ### 2. Backend & ML Setup (Python 3.12)
 ```bash

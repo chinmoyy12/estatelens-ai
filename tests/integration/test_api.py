@@ -308,6 +308,14 @@ def test_demo_checking_credentials_realtime_fx_and_online_sync(client: TestClien
     assert fx_data["base"] == "USD"
     assert {"USD", "EUR", "SGD", "INR", "GBP", "AED"}.issubset(set(fx_data["rates"].keys()))
 
+    # Public Guest Credentials must also sign in out-of-the-box
+    guest_res = client.post(
+        "/api/v1/auth/login",
+        json={"email": "guest@estatelens.ai", "password": "GuestAccess#2026!"},
+    )
+    assert guest_res.status_code == 200
+    assert guest_res.json()["user"]["email"] == "guest@estatelens.ai"
+
     # Online feed health probe & sync endpoint
     sync_res = client.post("/api/v1/data/sync-online", headers=demo_headers)
     assert sync_res.status_code == 200

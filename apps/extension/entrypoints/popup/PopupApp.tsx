@@ -548,25 +548,46 @@ export function PopupApp() {
               >
                 Pair Account
               </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setEmail('demo@estatelens.ai');
-                  setPassword('EstateLens#2026!');
-                }}
-                style={{
-                  background: '#F0FDFA',
-                  color: '#0F766E',
-                  border: '1px solid #99F6E4',
-                  borderRadius: 8,
-                  padding: '6px 10px',
-                  fontWeight: 600,
-                  fontSize: 11,
-                  cursor: 'pointer',
-                }}
-              >
-                Fill Demo Checking Account (demo@estatelens.ai)
-              </button>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setEmail('guest@estatelens.ai');
+                    setPassword('GuestAccess#2026!');
+                  }}
+                  style={{
+                    background: '#F8FAFC',
+                    color: '#102A43',
+                    border: '1px solid #CBD5E1',
+                    borderRadius: 8,
+                    padding: '6px 8px',
+                    fontWeight: 600,
+                    fontSize: 11,
+                    cursor: 'pointer',
+                  }}
+                >
+                  Fill Guest Account
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setEmail('demo@estatelens.ai');
+                    setPassword('EstateLens#2026!');
+                  }}
+                  style={{
+                    background: '#F0FDFA',
+                    color: '#0F766E',
+                    border: '1px solid #99F6E4',
+                    borderRadius: 8,
+                    padding: '6px 8px',
+                    fontWeight: 600,
+                    fontSize: 11,
+                    cursor: 'pointer',
+                  }}
+                >
+                  Fill Demo Account
+                </button>
+              </div>
             </form>
           )}
           {authMsg && <p style={{ fontSize: 11, marginTop: 8, color: '#0F766E' }}>{authMsg}</p>}

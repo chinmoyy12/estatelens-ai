@@ -28,6 +28,116 @@ DEMO_USER_EMAIL = "demo@estatelens.ai"
 DEMO_USER_PASSWORD = os.getenv("ESTATELENS_DEMO_PASSWORD") or "EstateLens#2026!"  # noqa: S105  # nosec B105
 DEMO_USER_NAME = "Aria Nair (Demo Analyst)"
 
+GUEST_USER_EMAIL = "guest@estatelens.ai"
+GUEST_USER_PASSWORD = os.getenv("ESTATELENS_GUEST_PASSWORD") or "GuestAccess#2026!"  # noqa: S105  # nosec B105
+GUEST_USER_NAME = "Public Guest User"
+
+
+def _seed_prebuilt_account(
+    db: Session,
+    email: str,
+    password: str,
+    full_name: str,
+    portfolio_name: str,
+) -> None:
+    """Idempotently seed a ready-to-use evaluator/guest account with benchmark saved items & portfolio."""
+    user = db.scalar(select(User).where(User.email == email))
+    if user:
+        return
+
+    user = User(
+        email=email,
+        full_name=full_name,
+        password_hash=hash_password(password),
+    )
+    user.preferences = UserPreference(
+        preferred_currency="USD",
+        preferred_area_unit="sqft",
+        theme="light",
+        default_country="USA",
+        default_city="New York",
+        extension_auto_detect=True,
+        consent_analytics=True,
+    )
+    db.add(user)
+    db.flush()
+
+    s1 = SavedProperty(
+        user_id=user.id,
+        title="Upper East Side 2BR Benchmark",
+        country="USA",
+        city="New York",
+        locality="Manhattan - Upper East Side",
+        property_type="apartment",
+        bedrooms=2,
+        bathrooms=2.0,
+        area_sqft=1180.0,
+        estimated_price_usd=1385000.0,
+        listed_or_tx_price_usd=1420000.0,
+        price_per_sqft_usd=1173.73,
+        notes="Seeded checking watchlist item for cross-app & extension sync.",
+        is_favorite=True,
+    )
+    s2 = SavedProperty(
+        user_id=user.id,
+        title="Tampines 4-Room HDB Benchmark",
+        country="Singapore",
+        city="Singapore",
+        locality="Tampines",
+        property_type="apartment",
+        bedrooms=3,
+        bathrooms=2.0,
+        area_sqft=990.0,
+        estimated_price_usd=445000.0,
+        listed_or_tx_price_usd=452000.0,
+        price_per_sqft_usd=449.49,
+        notes="High-liquidity Singapore public housing benchmark.",
+        is_favorite=True,
+    )
+    db.add_all([s1, s2])
+    db.flush()
+
+    portfolio = Portfolio(
+        user_id=user.id,
+        name=portfolio_name,
+        description="Sample multi-market portfolio pre-seeded for public evaluation.",
+    )
+    db.add(portfolio)
+    db.flush()
+    db.add_all(
+        [
+            PortfolioItem(
+                portfolio_id=portfolio.id,
+                saved_property_id=s1.id,
+                title="Upper East Side 2BR Condo",
+                country="USA",
+                city="New York",
+                locality="Manhattan - Upper East Side",
+                property_type="apartment",
+                area_sqft=1180.0,
+                estimated_value_usd=1385000.0,
+                purchase_price_usd=1350000.0,
+                monthly_rent_usd=5200.0,
+                annual_expenses_usd=18500.0,
+            ),
+            PortfolioItem(
+                portfolio_id=portfolio.id,
+                saved_property_id=s2.id,
+                title="Tampines 4-Room HDB",
+                country="Singapore",
+                city="Singapore",
+                locality="Tampines",
+                property_type="apartment",
+                area_sqft=990.0,
+                estimated_value_usd=445000.0,
+                purchase_price_usd=430000.0,
+                monthly_rent_usd=2650.0,
+                annual_expenses_usd=4200.0,
+            ),
+        ]
+    )
+    db.commit()
+
 
 def sync_dataset_and_models_to_db(
     db: Session,
@@ -150,98 +260,18 @@ def sync_dataset_and_models_to_db(
                 )
             db.commit()
 
-    # Seed an idempotent instant-access Demo Checking User so evaluators can sign in immediately
-    demo_user = db.scalar(select(User).where(User.email == DEMO_USER_EMAIL))
-    if not demo_user:
-        demo_user = User(
-            email=DEMO_USER_EMAIL,
-            full_name=DEMO_USER_NAME,
-            password_hash=hash_password(DEMO_USER_PASSWORD),
-        )
-        demo_user.preferences = UserPreference(
-            preferred_currency="USD",
-            preferred_area_unit="sqft",
-            theme="light",
-            default_country="USA",
-            default_city="New York",
-            extension_auto_detect=True,
-            consent_analytics=True,
-        )
-        db.add(demo_user)
-        db.flush()
-
-        s1 = SavedProperty(
-            user_id=demo_user.id,
-            title="Upper East Side 2BR Benchmark",
-            country="USA",
-            city="New York",
-            locality="Manhattan - Upper East Side",
-            property_type="apartment",
-            bedrooms=2,
-            bathrooms=2.0,
-            area_sqft=1180.0,
-            estimated_price_usd=1385000.0,
-            listed_or_tx_price_usd=1420000.0,
-            price_per_sqft_usd=1173.73,
-            notes="Seeded checking watchlist item for cross-app & extension sync.",
-            is_favorite=True,
-        )
-        s2 = SavedProperty(
-            user_id=demo_user.id,
-            title="Tampines 4-Room HDB Benchmark",
-            country="Singapore",
-            city="Singapore",
-            locality="Tampines",
-            property_type="apartment",
-            bedrooms=3,
-            bathrooms=2.0,
-            area_sqft=990.0,
-            estimated_price_usd=445000.0,
-            listed_or_tx_price_usd=452000.0,
-            price_per_sqft_usd=449.49,
-            notes="High-liquidity Singapore public housing benchmark.",
-            is_favorite=True,
-        )
-        db.add_all([s1, s2])
-        db.flush()
-
-        demo_portfolio = Portfolio(
-            user_id=demo_user.id,
-            name="Global Residential Benchmark Watchlist",
-            description="Sample multi-market portfolio pre-seeded for demo evaluation.",
-        )
-        db.add(demo_portfolio)
-        db.flush()
-        db.add_all(
-            [
-                PortfolioItem(
-                    portfolio_id=demo_portfolio.id,
-                    saved_property_id=s1.id,
-                    title="Upper East Side 2BR Condo",
-                    country="USA",
-                    city="New York",
-                    locality="Manhattan - Upper East Side",
-                    property_type="apartment",
-                    area_sqft=1180.0,
-                    estimated_value_usd=1385000.0,
-                    purchase_price_usd=1350000.0,
-                    monthly_rent_usd=5200.0,
-                    annual_expenses_usd=18500.0,
-                ),
-                PortfolioItem(
-                    portfolio_id=demo_portfolio.id,
-                    saved_property_id=s2.id,
-                    title="Tampines 4-Room HDB",
-                    country="Singapore",
-                    city="Singapore",
-                    locality="Tampines",
-                    property_type="apartment",
-                    area_sqft=990.0,
-                    estimated_value_usd=445000.0,
-                    purchase_price_usd=430000.0,
-                    monthly_rent_usd=2650.0,
-                    annual_expenses_usd=4200.0,
-                ),
-            ]
-        )
-        db.commit()
+    # Seed idempotent instant-access Demo & Public Guest accounts
+    _seed_prebuilt_account(
+        db,
+        DEMO_USER_EMAIL,
+        DEMO_USER_PASSWORD,
+        DEMO_USER_NAME,
+        "Global Residential Benchmark Watchlist",
+    )
+    _seed_prebuilt_account(
+        db,
+        GUEST_USER_EMAIL,
+        GUEST_USER_PASSWORD,
+        GUEST_USER_NAME,
+        "Public Guest Sample Watchlist",
+    )

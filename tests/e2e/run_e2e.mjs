@@ -93,9 +93,14 @@ async function run() {
       if (res.status() >= 500) failedRequests.push(`${res.status()} ${res.url()}`);
     });
 
-    // 1b. Verify 1-Click Demo Checking Account + Real-Time Sync + Seeded Portfolio/Saved items
+    // 1b. Verify Public Guest Access + 1-Click Demo Checking Account + Real-Time Sync
     await page.goto(`${WEB_URL}/auth`, { waitUntil: 'networkidle' });
-    await page.waitForSelector('text=demo@estatelens.ai', { timeout: 10000 });
+    await page.waitForSelector('text=guest@estatelens.ai', { timeout: 10000 });
+    await page.getByRole('button', { name: /Continue as Guest/i }).click();
+    await page.waitForURL(`${WEB_URL}/`, { timeout: 15000 });
+    await page.waitForSelector('text=Public', { timeout: 10000 });
+    await page.locator('aside button[title="Sign out"]').click();
+    await page.waitForURL(`${WEB_URL}/auth`, { timeout: 10000 });
     await page.getByRole('button', { name: /1-Click Demo Sign In/i }).click();
     await page.waitForURL(`${WEB_URL}/`, { timeout: 15000 });
     await page.waitForSelector('text=Real-Time Sync', { timeout: 15000 });
@@ -103,7 +108,7 @@ async function run() {
     await page.waitForSelector('text=Upper East Side 2BR Benchmark', { timeout: 10000 });
     await page.locator('aside button[title="Sign out"]').click();
     await page.waitForURL(`${WEB_URL}/auth`, { timeout: 10000 });
-    console.log('[e2e] Checking Demo Account (demo@estatelens.ai) + Seeded Watchlist + Real-Time Sync verified');
+    console.log('[e2e] Guest Login (guest@estatelens.ai) + Demo Account + Real-Time Sync verified');
 
     // 2. Journey 1: Register -> Login -> Dashboard -> Predict -> Save -> History
     const testEmail = `e2e_${Date.now()}@estatelens.dev`;
