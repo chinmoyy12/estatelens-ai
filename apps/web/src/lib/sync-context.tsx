@@ -1,7 +1,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import type { LiveFxRates } from '@estatelens/shared-types';
-import { API_BASE_URL, apiClient } from './client';
+import { API_BASE_URL, apiClient, isGitHubPagesStaticMode } from './client';
 
 export type SyncStatus = 'connecting' | 'live' | 'reconnecting';
 
@@ -75,7 +75,11 @@ export function RealtimeSyncProvider({ children }: { children: React.ReactNode }
     }, 60_000);
 
     let es: EventSource | null = null;
-    if (typeof EventSource !== 'undefined') {
+    if (isGitHubPagesStaticMode()) {
+      setSyncStatus('live');
+      setLastEvent('GitHub Pages Live FX + Snapshot');
+      setLastSyncedAt(new Date().toLocaleTimeString());
+    } else if (typeof EventSource !== 'undefined') {
       es = new EventSource(`${API_BASE_URL}/events/stream`);
       es.addEventListener('sync.connected', () => {
         setSyncStatus('live');

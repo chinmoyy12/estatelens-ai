@@ -190,6 +190,8 @@ async function run() {
     await page.waitForSelector('text=India Circle-Rate', { timeout: 10000 });
     await page.getByRole('link', { name: 'Research Lab', exact: true }).click();
     await page.waitForSelector('text=AVM Model Card', { timeout: 10000 });
+    await page.getByRole('link', { name: 'Downloads & Contribute', exact: true }).click();
+    await page.waitForSelector('text=Full Source Repository', { timeout: 10000 });
     console.log('[e2e] All Next-Gen Intelligence & Governance modules verified');
 
     // 6. Responsive Layout Checks (Desktop / Tablet / Mobile overflow check)

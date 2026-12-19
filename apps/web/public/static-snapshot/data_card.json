@@ -1,0 +1,72 @@
+{
+  "dataset_name": "EstateLens Multi-Region Verified Transaction Corpus",
+  "total_raw_records": 24000,
+  "unique_records": 23976,
+  "validated_usable_records": 23189,
+  "rejected_records": 811,
+  "meets_5000_threshold": true,
+  "temporal_coverage": {
+    "earliest_transaction": "2024-01-02",
+    "latest_transaction": "2026-12-01",
+    "collection_timestamp": "2026-12-18T03:28:06.744794+00:00"
+  },
+  "sources": [
+    {
+      "source_name": "NYC DOF Rolling Sales",
+      "license": "NYC Open Data Public Domain",
+      "homepage": "https://data.cityofnewyork.us/City-Government/NYC-Citywide-Rolling-Calendar-Sales/usep-8jbt",
+      "price_category": "verified_transaction",
+      "fetched_rows": 7500,
+      "status": "success"
+    },
+    {
+      "source_name": "Singapore HDB Resale (data.gov.sg)",
+      "license": "Singapore Open Data Licence",
+      "homepage": "https://data.gov.sg/datasets/d_8b84c4ee58e3cfc0ece0d773c8ca6abc/view",
+      "price_category": "verified_transaction",
+      "fetched_rows": 7500,
+      "status": "success"
+    },
+    {
+      "source_name": "France Geo-DVF (data.gouv.fr)",
+      "license": "Licence Ouverte 2.0",
+      "homepage": "https://files.data.gouv.fr/geo-dvf/latest/",
+      "price_category": "verified_transaction",
+      "fetched_rows": 9000,
+      "status": "success"
+    }
+  ],
+  "validation_rules": [
+    "Explicit area-unit enforcement (rejects unknown area units; never defaults unknown to sqft)",
+    "Strict price bounds ($5,000 to $50,000,000 USD) and PPSF bounds ($15 to $12,000 USD/sqft)",
+    "Composite content-fingerprint deduplication",
+    "Residential property-type filtering (rejects purely commercial/industrial/office sales)"
+  ],
+  "rejection_breakdown": [
+    {
+      "reason": "unsupported_property_type",
+      "count": 518
+    },
+    {
+      "reason": "invalid_area_range",
+      "count": 135
+    },
+    {
+      "reason": "extreme_price_outlier",
+      "count": 102
+    },
+    {
+      "reason": "extreme_price_per_sqft_outlier",
+      "count": 32
+    },
+    {
+      "reason": "duplicate_content_fingerprint",
+      "count": 24
+    }
+  ],
+  "known_biases_and_missingness": [
+    "NYC DOF Rolling Sales omits bedroom/bathroom counts; Singapore HDB omits bathroom counts and exact WGS-84 coordinates.",
+    "Only France Geo-DVF provides parcel-level WGS-84 latitude/longitude in the public CSV.",
+    "Geographic representation is concentrated in New York (USA), Singapore, and 4 French departments (75, 69, 33, 06)."
+  ]
+}

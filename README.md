@@ -13,9 +13,30 @@
 [![WXT Extension](https://img.shields.io/badge/WXT-Chrome%20%7C%20Edge%20%7C%20Firefox-0F766E)](https://wxt.dev/)
 [![Verified Dataset](https://img.shields.io/badge/Verified%20Transactions-23%2C189-102A43)](#-verified-real-world-dataset)
 [![EstateLens CI](https://github.com/chinmoyy12/estatelens-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/chinmoyy12/estatelens-ai/actions/workflows/ci.yml)
+[![GitHub Pages](https://github.com/chinmoyy12/estatelens-ai/actions/workflows/pages.yml/badge.svg)](https://chinmoyy12.github.io/estatelens-ai/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-success.svg)](LICENSE)
 
+**[Live GitHub Pages Preview](https://chinmoyy12.github.io/estatelens-ai/)** · **[Download Full Source & Extensions](https://github.com/chinmoyy12/estatelens-ai/releases/tag/v1.0.0)** · **[Contribute](CONTRIBUTING.md)**
+
 </div>
+
+---
+
+## Live Hosted Preview & Direct Downloads
+
+- **Live Web App (GitHub Pages):** **[https://chinmoyy12.github.io/estatelens-ai/](https://chinmoyy12.github.io/estatelens-ai/)**
+  *(Serves the verified 23,189-record open-data & 14-model benchmark snapshot, live browser ECB FX & Open-Meteo climate feeds, and supports connecting your local or hosted FastAPI server on the **Downloads & Contribute** page.)*
+
+| Package / Artifact | Format | Direct Download |
+|---|---|---|
+| **Full Source Code (main branch)** | `.zip` | [estatelens-ai-main.zip](https://github.com/chinmoyy12/estatelens-ai/archive/refs/heads/main.zip) |
+| **Full Source Code (Unix archive)** | `.tar.gz` | [estatelens-ai-main.tar.gz](https://github.com/chinmoyy12/estatelens-ai/archive/refs/heads/main.tar.gz) |
+| **Chrome / Brave / Opera / Vivaldi Extension (MV3)** | `.zip` | [estatelens-extension-chrome-mv3.zip](https://github.com/chinmoyy12/estatelens-ai/releases/download/v1.0.0/estatelens-extension-chrome-mv3.zip) |
+| **Microsoft Edge Extension (MV3)** | `.zip` | [estatelens-extension-edge-mv3.zip](https://github.com/chinmoyy12/estatelens-ai/releases/download/v1.0.0/estatelens-extension-edge-mv3.zip) |
+| **Mozilla Firefox Extension (MV2)** | `.zip` | [estatelens-extension-firefox-mv2.zip](https://github.com/chinmoyy12/estatelens-ai/releases/download/v1.0.0/estatelens-extension-firefox-mv2.zip) |
+| **Verified Dataset (23,189 Records) & Benchmark Reports** | `.zip` | [estatelens-dataset-and-benchmarks.zip](https://github.com/chinmoyy12/estatelens-ai/releases/download/v1.0.0/estatelens-dataset-and-benchmarks.zip) |
+
+Want to improve EstateLens AI? [Fork the repo](https://github.com/chinmoyy12/estatelens-ai/fork), read [CONTRIBUTING.md](CONTRIBUTING.md), or open a [Feature Request / Bug Report](https://github.com/chinmoyy12/estatelens-ai/issues/new/choose).
 
 ---
 

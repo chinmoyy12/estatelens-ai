@@ -13,6 +13,7 @@ import {
   CloudRain,
   Cpu,
   Database,
+  Download,
   FileText,
   GitCompare,
   History,
@@ -29,6 +30,7 @@ import {
   X,
 } from 'lucide-react';
 import { useAuth } from '../lib/auth-context';
+import { isGitHubPagesStaticMode } from '../lib/client';
 import { useRealtimeSync } from '../lib/sync-context';
 import { BrandLogo } from './BrandLogo';
 
@@ -68,6 +70,7 @@ const NAV_GROUPS: Array<{
       { to: '/models', label: { en: 'Model Intelligence', hi: 'मॉडल बुद्धिमत्ता', as: 'মডেল বুদ্ধিমত্তা' }, icon: Activity },
       { to: '/data', label: { en: 'Data Observatory', hi: 'डेटा स्रोत', as: 'তথ্য উৎস' }, icon: Database },
       { to: '/lab', label: { en: 'Research Lab', hi: 'रिसर्च लैब', as: 'গৱেষণাগাৰ' }, icon: Cpu },
+      { to: '/downloads', label: { en: 'Downloads & Contribute', hi: 'डाउनलोड और योगदान', as: 'ডাউনল’ড আৰু অৱদান' }, icon: Download },
       { to: '/settings', label: { en: 'Settings', hi: 'सेटिंग्स', as: 'ছেটিংছ' }, icon: Settings },
     ],
   },
@@ -305,6 +308,19 @@ export function AppLayout({ children }: { children: React.ReactNode }) {
         </header>
 
         <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8">
+          {isGitHubPagesStaticMode() && (
+            <div className="mb-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-2.5 text-xs text-amber-900 dark:border-amber-900/50 dark:bg-amber-950/30 dark:text-amber-200">
+              <span>
+                <strong>GitHub Pages Live Preview:</strong> Running verified 23,189-record open-data snapshots + live browser ECB FX & Open-Meteo climate feeds. Connect a local/hosted FastAPI URL for live XGBoost predictions & Auth.
+              </span>
+              <NavLink
+                to="/downloads"
+                className="rounded-md bg-[#102A43] px-2.5 py-1 text-[11px] font-semibold text-white hover:bg-[#1E3A5F]"
+              >
+                Downloads & Backend Setup
+              </NavLink>
+            </div>
+          )}
           <motion.div
             key={location.pathname}
             initial={{ opacity: 0, y: 8 }}

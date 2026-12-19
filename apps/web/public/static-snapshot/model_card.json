@@ -1,0 +1,155 @@
+{
+  "model_name": "XGBoost Regressor",
+  "model_version": "v20261218_040154",
+  "dataset_version": "open_verified_23189_20261218",
+  "trained_at": "2026-12-18T04:01:57.254712+00:00",
+  "artifact_checksum_sha256": "1a60e459601ddd8171b14d3256c2a2fe79079d1e64877a86256bd395cbacdf34",
+  "governance_framework_reference": [
+    "IAAO Standard on Automated Valuation Models (Methodological Reference)",
+    "NIST AI Risk Management Framework (Transparency, Calibration & Human Oversight)",
+    "RICS Responsible Use of AI in Surveying Practice (Interpretability Guidance)"
+  ],
+  "certification_disclaimer": "Methodological alignment only; not an officially certified regulatory appraisal system.",
+  "intended_use": {
+    "primary_purpose": "Automated residential property transaction-price estimation with conformal uncertainty bounds and SHAP explainability.",
+    "intended_users": "Homebuyers, real-estate analysts, researchers, and portfolio managers.",
+    "out_of_scope": [
+      "Legally binding mortgage underwriting appraisals",
+      "Commercial/industrial valuation",
+      "Automated credit or housing eligibility decisions",
+      "Geographies outside verified training coverage without OOD escalation"
+    ]
+  },
+  "target_and_splits": {
+    "target_variable": "Verified Transaction Price (USD normalized; strictly separated from asking/rental prices)",
+    "splitting_strategy": "GroupShuffleSplit by property address/parcel group key (prevents building leakage)",
+    "train_records": 16288,
+    "validation_calibration_records": 3491,
+    "untouched_test_records": 3410
+  },
+  "quantitative_performance": {
+    "test_mae_usd": 200880.67,
+    "test_rmse_usd": 959396.11,
+    "test_median_ae_usd": 51190.34,
+    "test_r2": 0.5349,
+    "test_smape_pct": 20.85,
+    "conformal_nominal_coverage": 0.9,
+    "conformal_empirical_coverage": 0.8956,
+    "mean_interval_width_usd": 716050.44
+  },
+  "fairness_and_protected_attributes": {
+    "protected_attributes_excluded": true,
+    "excluded_fields": [
+      "race",
+      "ethnicity",
+      "religion",
+      "gender",
+      "age_of_applicant",
+      "nationality",
+      "income_source"
+    ],
+    "segment_error_disparity_audit": [
+      {
+        "segment_type": "property_type",
+        "segment_value": "independent_house",
+        "count": 1223,
+        "mae_usd": 276930.31,
+        "rmse_usd": 641474.09,
+        "r2": 0.6208
+      },
+      {
+        "segment_type": "property_type",
+        "segment_value": "apartment",
+        "count": 2187,
+        "mae_usd": 158352.68,
+        "rmse_usd": 1097749.37,
+        "r2": 0.4992
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "New York",
+        "count": 1017,
+        "mae_usd": 507324.49,
+        "rmse_usd": 1711171.64,
+        "r2": 0.4707
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Singapore",
+        "count": 1014,
+        "mae_usd": 25736.65,
+        "rmse_usd": 36904.0,
+        "r2": 0.9236
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Paris",
+        "count": 359,
+        "mae_usd": 127693.19,
+        "rmse_usd": 225633.02,
+        "r2": 0.6738
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Tassin-La-Demi-Lune",
+        "count": 16,
+        "mae_usd": 32836.53,
+        "rmse_usd": 37989.97,
+        "r2": 0.7693
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Lyon",
+        "count": 77,
+        "mae_usd": 68087.84,
+        "rmse_usd": 99439.48,
+        "r2": 0.7101
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Caluire-Et-Cuire",
+        "count": 23,
+        "mae_usd": 54531.19,
+        "rmse_usd": 87179.99,
+        "r2": 0.7907
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Villefranche-Sur-Sa\u00f4ne",
+        "count": 19,
+        "mae_usd": 29001.99,
+        "rmse_usd": 35562.44,
+        "r2": 0.6945
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Oullins",
+        "count": 13,
+        "mae_usd": 91289.05,
+        "rmse_usd": 152770.33,
+        "r2": 0.4347
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "B\u00e8gles",
+        "count": 14,
+        "mae_usd": 21924.94,
+        "rmse_usd": 33471.47,
+        "r2": 0.2915
+      },
+      {
+        "segment_type": "city",
+        "segment_value": "Gradignan",
+        "count": 16,
+        "mae_usd": 79543.54,
+        "rmse_usd": 201041.72,
+        "r2": 0.3591
+      }
+    ]
+  },
+  "known_limitations": [
+    "Interior renovation state, view/orientation, and private off-market concessions are unobserved unless entered.",
+    "Multi-unit whole-building NYC sales drive higher tail RMSE in the New York segment compared with standardized Singapore HDB apartments.",
+    "Out-of-distribution cities trigger widened uncertainty and human-review escalation flags."
+  ]
+}

@@ -24,6 +24,7 @@ import { PortfolioPage } from './pages/PortfolioPage';
 import { CopilotPage } from './pages/CopilotPage';
 import { DocumentsPage } from './pages/DocumentsPage';
 import { ResearchLabPage } from './pages/ResearchLabPage';
+import { DownloadsPage } from './pages/DownloadsPage';
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -43,7 +44,7 @@ export function App() {
         <QueryClientProvider client={queryClient}>
           <RealtimeSyncProvider>
             <AuthProvider>
-              <BrowserRouter>
+              <BrowserRouter basename={import.meta.env.BASE_URL}>
                 <AppLayout>
                   <Routes>
                     <Route path="/" element={<OverviewPage />} />
@@ -63,6 +64,7 @@ export function App() {
                     <Route path="/models" element={<ModelIntelligencePage />} />
                     <Route path="/data" element={<DataSourcesPage />} />
                     <Route path="/lab" element={<ResearchLabPage />} />
+                    <Route path="/downloads" element={<DownloadsPage />} />
                     <Route path="/settings" element={<SettingsPage />} />
                     <Route path="/auth" element={<AuthPage />} />
                     <Route path="*" element={<Navigate to="/" replace />} />
