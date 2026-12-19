@@ -12,6 +12,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![WXT Extension](https://img.shields.io/badge/WXT-Chrome%20%7C%20Edge%20%7C%20Firefox-0F766E)](https://wxt.dev/)
 [![Verified Dataset](https://img.shields.io/badge/Verified%20Transactions-23%2C189-102A43)](#-verified-real-world-dataset)
+[![EstateLens CI](https://github.com/chinmoyy12/estatelens-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/chinmoyy12/estatelens-ai/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-success.svg)](LICENSE)
 
 </div>
